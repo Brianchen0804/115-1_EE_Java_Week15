@@ -22,7 +22,7 @@ public class Ex1 {
 		else
 			System.out.println("資料夾" + dirname + "已經存在或其他原因無法新增! ");
 
-		System.out.print("\n請輸入要新增的所有檔案名稱:");
+		System.out.print("\n請輸入要新增的所有所有檔案名稱:");
 		filename = keyin.next();
 
 		// 宣告一指向檔案名稱為filename的File類別物件變數f，
